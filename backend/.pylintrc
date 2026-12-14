@@ -1,0 +1,35 @@
+[MAIN]
+ignore=.venv,venv,node_modules,__pycache__
+jobs=0
+
+[MESSAGES CONTROL]
+disable=
+    missing-module-docstring,
+    missing-class-docstring,
+    missing-function-docstring,
+    too-few-public-methods,
+    too-many-arguments,
+    too-many-positional-arguments,
+    too-many-locals,
+    too-many-instance-attributes,
+    fixme,
+    line-too-long,
+    broad-exception-caught,
+    invalid-name,
+    duplicate-code,
+    global-statement,
+    import-outside-toplevel
+
+[FORMAT]
+max-line-length=120
+
+[DESIGN]
+max-args=10
+max-branches=15
+max-statements=60
+
+[BASIC]
+good-names=i,j,k,e,f,r,l,p,a,fp,_
+
+[VARIABLES]
+init-import=no
